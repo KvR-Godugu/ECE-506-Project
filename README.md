@@ -1,4 +1,3 @@
-```markdown
 # ECE 506 Formal Verification Project: 4-Port Round-Robin Arbiter
 
 **Author:** Krishnavardhan Raju Godugu (PSU ID: 904179101)  
