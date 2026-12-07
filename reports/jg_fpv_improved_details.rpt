@@ -1,0 +1,373 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2024.06p002 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+    Host Name: mo.ece.pdx.edu
+    User Name: krgodugu
+    Printed on: Thursday, Dec 3, 2026 05:46:06 PM PST
+    Working Directory: /home/krgodugu/common/Desktop/ECE 506/Final/scripts
+
+
+==============================================================
+DESIGN INFO
+==============================================================
+    Top Level Module     : rr_arbiter_4port
+    Clocks               : clk
+    Resets               : !rst_n
+    Global Stopats       :     <none>
+    Global Assumptions   :     <none>
+
+==============================================================
+SUMMARY
+==============================================================
+    Total Tasks           : 1
+    Total Properties      : 25
+          assumptions     : 4                   
+           - approved     : 0                   ( 0.0% )
+           - temporary    : 4                   ( 100.0% )
+          assertions      : 9                   
+           - proven       : 9                   ( 100.0% )
+           - marked_proven: 0                   ( 0.0% )
+           - cex          : 0                   ( 0.0% )
+           - ar_cex       : 0                   ( 0.0% )
+           - undetermined : 0                   ( 0.0% )
+           - unprocessed  : 0                   ( 0.0% )
+           - error        : 0                   ( 0.0% )
+          covers          : 12                  
+           - unreachable  : 0                   ( 0.0% )
+           - covered      : 12                  ( 100.0% )
+           - ar_covered   : 0                   ( 0.0% )
+           - undetermined : 0                   ( 0.0% )
+           - unprocessed  : 0                   ( 0.0% )
+           - error        : 0                   ( 0.0% )
+
+==============================================================
+RESULTS
+==============================================================
+
+--------------------------------------------------------------------------------------------------------------------------------------
+       Name                                                                          |    Result    |  Engine  |  Bound  |  Time    
+--------------------------------------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]---------------------------------------------------------------------------------------------------------------------
+[1]   rr_arbiter_4port.u_arbiter_sva.gen_req_hold[0].asm_req_hold:precondition1           covered         N             2    0.005 s      
+[2]   rr_arbiter_4port.u_arbiter_sva.gen_req_hold[1].asm_req_hold:precondition1           covered         PRE           1    0.000 s      
+[3]   rr_arbiter_4port.u_arbiter_sva.gen_req_hold[2].asm_req_hold:precondition1           covered         PRE           1    0.000 s      
+[4]   rr_arbiter_4port.u_arbiter_sva.gen_req_hold[3].asm_req_hold:precondition1           covered         PRE           1    0.000 s      
+[5]   rr_arbiter_4port.u_arbiter_sva.ast_reset_state                                      proven          PRE    Infinite    0.000 s      
+[6]   rr_arbiter_4port.u_arbiter_sva.ast_reset_state:precondition1                        covered         PRE           1    0.000 s      
+[7]   rr_arbiter_4port.u_arbiter_sva.ast_mutex_grant                                      proven          Hp     Infinite    0.010 s      
+[8]   rr_arbiter_4port.u_arbiter_sva.ast_valid_grant                                      proven          Hp     Infinite    0.011 s      
+[9]   rr_arbiter_4port.u_arbiter_sva.ast_no_deadlock                                      proven          Hp     Infinite    0.011 s      
+[10]  rr_arbiter_4port.u_arbiter_sva.ast_no_deadlock:precondition1                        covered         PRE           1    0.000 s      
+[11]  rr_arbiter_4port.u_arbiter_sva.ast_rr_rotation                                      proven          Hp     Infinite    0.013 s      
+[12]  rr_arbiter_4port.u_arbiter_sva.ast_rr_rotation:precondition1                        covered         PRE           1    0.000 s      
+[13]  rr_arbiter_4port.u_arbiter_sva.ast_live_port0                                       proven          N          (14)    0.008 s      
+[14]  rr_arbiter_4port.u_arbiter_sva.ast_live_port0:precondition1                         covered         PRE           1    0.000 s      
+[15]  rr_arbiter_4port.u_arbiter_sva.ast_live_port1                                       proven          N          (14)    0.025 s      
+[16]  rr_arbiter_4port.u_arbiter_sva.ast_live_port1:precondition1                         covered         PRE           1    0.000 s      
+[17]  rr_arbiter_4port.u_arbiter_sva.ast_live_port2                                       proven          N          (14)    0.025 s      
+[18]  rr_arbiter_4port.u_arbiter_sva.ast_live_port2:precondition1                         covered         PRE           1    0.000 s      
+[19]  rr_arbiter_4port.u_arbiter_sva.ast_live_port3                                       proven          N          (13)    0.025 s      
+[20]  rr_arbiter_4port.u_arbiter_sva.ast_live_port3:precondition1                         covered         PRE           1    0.000 s      
+[21]  rr_arbiter_4port.u_arbiter_sva.cov_full_rr                                          covered         Hp            4    0.014 s      
+
+==============================================================
+ASSUMPTIONS
+==============================================================
+
+-------------------------------------------------------------------------------
+       Name    |  Expression  |  Location     |  Status      |  Dependencies                  
+-------------------------------------------------------------------------------
+[1]   <embedded>::rr_arbiter_4port.u_arbiter_sva.gen_req_hold[0].asm_req_hold  u_arbiter_sva.gen_req_hold[0].asm_req_hold  N/A temporary
+[2]   <embedded>::rr_arbiter_4port.u_arbiter_sva.gen_req_hold[1].asm_req_hold  u_arbiter_sva.gen_req_hold[1].asm_req_hold  N/A temporary
+[3]   <embedded>::rr_arbiter_4port.u_arbiter_sva.gen_req_hold[2].asm_req_hold  u_arbiter_sva.gen_req_hold[2].asm_req_hold  N/A temporary
+[4]   <embedded>::rr_arbiter_4port.u_arbiter_sva.gen_req_hold[3].asm_req_hold  u_arbiter_sva.gen_req_hold[3].asm_req_hold  N/A temporary
+
+==============================================================
+DETAILED RESULTS
+==============================================================
+
+---[ <embedded> ]--------------------------------------------------------------
+[1]
+    Name       : rr_arbiter_4port.u_arbiter_sva.gen_req_hold[0].asm_req_hold
+    Expression : u_arbiter_sva.gen_req_hold[0].asm_req_hold
+    Type       : assume
+    Location   : ../sva/arbiter_sva.sv, 31
+
+    Status     : temporary
+[2]
+    Name       : rr_arbiter_4port.u_arbiter_sva.gen_req_hold[0].asm_req_hold:precondition1
+    Expression : u_arbiter_sva.gen_req_hold[0].asm_req_hold_precondition1
+    Type       : cover
+    Location   : ../sva/arbiter_sva.sv, 31
+
+    Result     : covered
+    Bound      : 2
+    Time       : 0.005 s
+    Engine     : N
+
+
+[3]
+    Name       : rr_arbiter_4port.u_arbiter_sva.gen_req_hold[1].asm_req_hold
+    Expression : u_arbiter_sva.gen_req_hold[1].asm_req_hold
+    Type       : assume
+    Location   : ../sva/arbiter_sva.sv, 31
+
+    Status     : temporary
+[4]
+    Name       : rr_arbiter_4port.u_arbiter_sva.gen_req_hold[1].asm_req_hold:precondition1
+    Expression : u_arbiter_sva.gen_req_hold[1].asm_req_hold_precondition1
+    Type       : cover
+    Location   : ../sva/arbiter_sva.sv, 31
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.000 s
+    Engine     : PRE
+
+
+[5]
+    Name       : rr_arbiter_4port.u_arbiter_sva.gen_req_hold[2].asm_req_hold
+    Expression : u_arbiter_sva.gen_req_hold[2].asm_req_hold
+    Type       : assume
+    Location   : ../sva/arbiter_sva.sv, 31
+
+    Status     : temporary
+[6]
+    Name       : rr_arbiter_4port.u_arbiter_sva.gen_req_hold[2].asm_req_hold:precondition1
+    Expression : u_arbiter_sva.gen_req_hold[2].asm_req_hold_precondition1
+    Type       : cover
+    Location   : ../sva/arbiter_sva.sv, 31
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.000 s
+    Engine     : PRE
+
+
+[7]
+    Name       : rr_arbiter_4port.u_arbiter_sva.gen_req_hold[3].asm_req_hold
+    Expression : u_arbiter_sva.gen_req_hold[3].asm_req_hold
+    Type       : assume
+    Location   : ../sva/arbiter_sva.sv, 31
+
+    Status     : temporary
+[8]
+    Name       : rr_arbiter_4port.u_arbiter_sva.gen_req_hold[3].asm_req_hold:precondition1
+    Expression : u_arbiter_sva.gen_req_hold[3].asm_req_hold_precondition1
+    Type       : cover
+    Location   : ../sva/arbiter_sva.sv, 31
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.000 s
+    Engine     : PRE
+
+
+[9]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_reset_state
+    Expression : u_arbiter_sva.ast_reset_state
+    Type       : assert
+    Location   : ../sva/arbiter_sva.sv, 40
+
+    Result     : proven
+    Bound      : Infinite
+    Time       : 0.000 s
+    Engine     : PRE
+
+
+[10]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_reset_state:precondition1
+    Expression : u_arbiter_sva.ast_reset_state_precondition1
+    Type       : cover
+    Location   : ../sva/arbiter_sva.sv, 40
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.000 s
+    Engine     : PRE
+
+
+[11]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_mutex_grant
+    Expression : u_arbiter_sva.ast_mutex_grant
+    Type       : assert
+    Location   : ../sva/arbiter_sva.sv, 45
+
+    Result     : proven
+    Bound      : Infinite
+    Time       : 0.010 s
+    Engine     : Hp
+
+
+[12]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_valid_grant
+    Expression : u_arbiter_sva.ast_valid_grant
+    Type       : assert
+    Location   : ../sva/arbiter_sva.sv, 50
+
+    Result     : proven
+    Bound      : Infinite
+    Time       : 0.011 s
+    Engine     : Hp
+
+
+[13]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_no_deadlock
+    Expression : u_arbiter_sva.ast_no_deadlock
+    Type       : assert
+    Location   : ../sva/arbiter_sva.sv, 55
+
+    Result     : proven
+    Bound      : Infinite
+    Time       : 0.011 s
+    Engine     : Hp
+
+
+[14]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_no_deadlock:precondition1
+    Expression : u_arbiter_sva.ast_no_deadlock_precondition1
+    Type       : cover
+    Location   : ../sva/arbiter_sva.sv, 55
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.000 s
+    Engine     : PRE
+
+
+[15]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_rr_rotation
+    Expression : u_arbiter_sva.ast_rr_rotation
+    Type       : assert
+    Location   : ../sva/arbiter_sva.sv, 60
+
+    Result     : proven
+    Bound      : Infinite
+    Time       : 0.013 s
+    Engine     : Hp
+
+
+[16]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_rr_rotation:precondition1
+    Expression : u_arbiter_sva.ast_rr_rotation_precondition1
+    Type       : cover
+    Location   : ../sva/arbiter_sva.sv, 60
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.000 s
+    Engine     : PRE
+
+
+[17]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_live_port0
+    Expression : u_arbiter_sva.ast_live_port0
+    Type       : assert
+    Location   : ../sva/arbiter_sva.sv, 70
+
+    Result     : proven
+    Bound      : (14)
+    Time       : 0.008 s
+    Engine     : N
+
+
+[18]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_live_port0:precondition1
+    Expression : u_arbiter_sva.ast_live_port0_precondition1
+    Type       : cover
+    Location   : ../sva/arbiter_sva.sv, 70
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.000 s
+    Engine     : PRE
+
+
+[19]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_live_port1
+    Expression : u_arbiter_sva.ast_live_port1
+    Type       : assert
+    Location   : ../sva/arbiter_sva.sv, 75
+
+    Result     : proven
+    Bound      : (14)
+    Time       : 0.025 s
+    Engine     : N
+
+
+[20]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_live_port1:precondition1
+    Expression : u_arbiter_sva.ast_live_port1_precondition1
+    Type       : cover
+    Location   : ../sva/arbiter_sva.sv, 75
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.000 s
+    Engine     : PRE
+
+
+[21]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_live_port2
+    Expression : u_arbiter_sva.ast_live_port2
+    Type       : assert
+    Location   : ../sva/arbiter_sva.sv, 80
+
+    Result     : proven
+    Bound      : (14)
+    Time       : 0.025 s
+    Engine     : N
+
+
+[22]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_live_port2:precondition1
+    Expression : u_arbiter_sva.ast_live_port2_precondition1
+    Type       : cover
+    Location   : ../sva/arbiter_sva.sv, 80
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.000 s
+    Engine     : PRE
+
+
+[23]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_live_port3
+    Expression : u_arbiter_sva.ast_live_port3
+    Type       : assert
+    Location   : ../sva/arbiter_sva.sv, 85
+
+    Result     : proven
+    Bound      : (13)
+    Time       : 0.025 s
+    Engine     : N
+
+
+[24]
+    Name       : rr_arbiter_4port.u_arbiter_sva.ast_live_port3:precondition1
+    Expression : u_arbiter_sva.ast_live_port3_precondition1
+    Type       : cover
+    Location   : ../sva/arbiter_sva.sv, 85
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.000 s
+    Engine     : PRE
+
+
+[25]
+    Name       : rr_arbiter_4port.u_arbiter_sva.cov_full_rr
+    Expression : u_arbiter_sva.cov_full_rr
+    Type       : cover
+    Location   : ../sva/arbiter_sva.sv, 94
+
+    Result     : covered
+    Bound      : 4
+    Time       : 0.014 s
+    Engine     : Hp
+
+
+-------------------------------------------------------------------------------

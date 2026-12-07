@@ -1,0 +1,34 @@
+
+  Design/Setup analysis results
+  -----------------------------
+
+  > Oscillating pure combinational loops
+
+      Loops comprise these groups of net:
+
+      [   0]    gnt
+
+  > Combinational loops
+
+      Loops comprise these groups of net:
+
+      [   0]    gnt
+
+      [   1]    gnt
+
+  Summary
+  -------
+
+  Reset violations                 :    0
+  Clock violations                 :    0
+  Glitch violations                :    0
+  Oscillating pure comb. loops     :    1
+  Oscillating latch/ff comb. loops :    0
+  Combinational loops              :    2
+  Multidriven nets                 :    0
+  Multidriven output modports      :    0
+
+  > Model is incorrect due to design/setup issues
+    Please fix issues before continuing.
+
+

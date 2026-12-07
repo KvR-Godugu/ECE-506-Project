@@ -1,0 +1,12 @@
+Statistics [for instance "rr_arbiter_4port"]
+---------------------------
+# Flops:         2 (63) (58 property flop bits)
+# Latches:       0 (0)
+# Gates:         458 (566)
+# Nets:          490
+# Ports:         4
+# RTL Lines:     161
+# RTL Instances: 2
+# Embedded Assumptions: 4
+# Embedded Assertions:  9
+# Embedded Covers:      12

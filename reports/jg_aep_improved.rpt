@@ -1,0 +1,145 @@
+***********************************************************
+  Title: Jasper(TM) - Superlint Violation/Property Report  
+***********************************************************
+
+  Date: Dec 03 18:24:12 PST 2026  
+  Tool Version: 2024.06p002 64 bits  
+  Top Module: rr_arbiter_4port  
+
+
+********************************************************************************************
+      Section 1: AUTO_FORMAL DOMAIN
+********************************************************************************************
+
+============================================================================================
+      Section 1.1: VIOLATIONS SUMMARY
+============================================================================================
+-------------------------------------------------------------
+ Category         | Error | Warning | Info | Waived | Total 
+-------------------------------------------------------------
+  AUTO_FORMAL_CASE   1       0         0      0        1     
+
+
+============================================================================================
+      Section 1.2: VIOLATIONS DETAILS  -  AUTO_FORMAL_CASE
+============================================================================================
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Severity | Tag         | Message                                                           | Source Location                 | Instance-Module                   | Grouping Status 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Error      CAS_IS_DFRC   "A reachable default case was found for case with selector 'gnt'"   ../rtl/arbiter_improved.sv :60    rr_arbiter_4port-rr_arbiter_4port   -               
+
+
+
+********************************************************************************************
+      Section 2: LINT DOMAIN
+********************************************************************************************
+
+============================================================================================
+      Section 2.1: VIOLATIONS SUMMARY
+============================================================================================
+--------------------------------------------------------
+ Category    | Error | Warning | Info | Waived | Total 
+--------------------------------------------------------
+  CODINGSTYLE   0       2         0      0        2     
+  FILEFORMAT    0       1         0      0        1     
+  STRUCTURAL    0       3         0      0        3     
+  Total         0       6         0      0        6     
+
+
+============================================================================================
+      Section 2.2: VIOLATIONS DETAILS  -  CODINGSTYLE
+============================================================================================
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Severity | Tag         | Message                                                                              | Source Location                 | Instance-Module    | Grouping Status 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Warning    CAS_NR_DEFX   "Signal 'mask_next' assigned in case statement is not assigned to X in default case"   ../rtl/arbiter_improved.sv :55    *-rr_arbiter_4port   -               
+[2]     Warning    OTP_NR_READ   "Output port 'gnt' is read inside the design-unit 'rr_arbiter_4port'"                  ../rtl/arbiter_improved.sv :55    *-rr_arbiter_4port   -               
+
+
+============================================================================================
+      Section 2.3: VIOLATIONS DETAILS  -  FILEFORMAT
+============================================================================================
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Severity | Tag         | Message                                                                       | Source Location                | Instance-Module    | Grouping Status 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Warning    FIL_MS_DUNM   "Module name 'rr_arbiter_4port' differs from file name 'arbiter_improved.sv'"   ../rtl/arbiter_improved.sv :9    *-rr_arbiter_4port   -               
+
+
+============================================================================================
+      Section 2.4: VIOLATIONS DETAILS  -  STRUCTURAL
+============================================================================================
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Severity | Tag         | Message                                                                                  | Source Location                 | Instance-Module                   | Grouping Status 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Warning    CMB_NR_TLIO   "Combinational path detected between top-level input 'rst_n' and top-level output 'gnt'"   ../rtl/arbiter_improved.sv :13    rr_arbiter_4port-rr_arbiter_4port   Grouped         
+[2]     Warning    FLP_NO_ASRT   "Flip-flop 'mask_q' does not have any asynchronous set or reset"                           ../rtl/arbiter_improved.sv :65    *-rr_arbiter_4port                  -               
+[3]     Warning    MOD_NO_IPRG   "Input port 'req' of top-level design-unit is not registered"                              ../rtl/arbiter_improved.sv :12    rr_arbiter_4port-rr_arbiter_4port   -               
+
+
+********************************************************************************************
+
+
+********************************************************************************************
+      Section 3: AUTO_FORMAL Domain: 
+********************************************************************************************
+
+============================================================================================
+      Section 3.1: PROPERTIES SUMMARY
+============================================================================================
+-------------------------------------------------------------------------------------------------------------
+ Category              | CEX | Unreachable | Unprocessed | Undetermined | Proven | Covered | Waived | Total 
+-------------------------------------------------------------------------------------------------------------
+  AUTO_FORMAL_CASE        1     0             0             0              0        0         0        1     
+  AUTO_FORMAL_DEAD_CODE   0     0             0             0              0        17        0        17    
+  AUTO_FORMAL_SIGNALS     0     0             0             0              0        1         0        1     
+  Total                   1     0             0             0              0        18        0        19    
+
+
+============================================================================================
+      Section 3.2: PROPERTIES DETAILS  -  AUTO_FORMAL_CASE
+============================================================================================
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Status | Tag         | Property Name       | Engine | Time     | Bound | Source Location                 | Instance-Module                   | Grouping status 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Error    CAS_IS_DFRC   default_case_prop_8   J        0.042783   1       ../rtl/arbiter_improved.sv :60    rr_arbiter_4port-rr_arbiter_4port   -               
+
+
+============================================================================================
+      Section 3.3: PROPERTIES DETAILS  -  AUTO_FORMAL_DEAD_CODE
+============================================================================================
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Status | Tag         | Property Name     | Engine | Time        | Bound | Source Location                 | Instance-Module                   | Grouping status 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Passed   BLK_NO_RCHB   dead_code_prop_9    PRE      0             1       ../rtl/arbiter_improved.sv :27    rr_arbiter_4port-rr_arbiter_4port   -               
+[2]     Passed   BLK_NO_RCHB   dead_code_prop_10   N        0.000983953   1       ../rtl/arbiter_improved.sv :28    rr_arbiter_4port-rr_arbiter_4port   -               
+[3]     Passed   BLK_NO_RCHB   dead_code_prop_11   N        0.000422955   1       ../rtl/arbiter_improved.sv :29    rr_arbiter_4port-rr_arbiter_4port   -               
+[4]     Passed   BLK_NO_RCHB   dead_code_prop_12   N        0.000313044   1       ../rtl/arbiter_improved.sv :30    rr_arbiter_4port-rr_arbiter_4port   -               
+[5]     Passed   BLK_NO_RCHB   dead_code_prop_13   N        0.000813007   1       ../rtl/arbiter_improved.sv :31    rr_arbiter_4port-rr_arbiter_4port   -               
+[6]     Passed   BLK_NO_RCHB   dead_code_prop_14   PRE      0             1       ../rtl/arbiter_improved.sv :36    rr_arbiter_4port-rr_arbiter_4port   -               
+[7]     Passed   BLK_NO_RCHB   dead_code_prop_15   N        0.000983953   1       ../rtl/arbiter_improved.sv :37    rr_arbiter_4port-rr_arbiter_4port   -               
+[8]     Passed   BLK_NO_RCHB   dead_code_prop_16   N        0.000422955   1       ../rtl/arbiter_improved.sv :38    rr_arbiter_4port-rr_arbiter_4port   -               
+[9]     Passed   BLK_NO_RCHB   dead_code_prop_17   N        0.000313044   1       ../rtl/arbiter_improved.sv :39    rr_arbiter_4port-rr_arbiter_4port   -               
+[10]    Passed   BLK_NO_RCHB   dead_code_prop_18   N        0.000813007   1       ../rtl/arbiter_improved.sv :40    rr_arbiter_4port-rr_arbiter_4port   -               
+[11]    Passed   BLK_NO_RCHB   dead_code_prop_19   PRE      0             1       ../rtl/arbiter_improved.sv :48    rr_arbiter_4port-rr_arbiter_4port   -               
+[12]    Passed   BLK_NO_RCHB   dead_code_prop_20   N        0.000813007   1       ../rtl/arbiter_improved.sv :50    rr_arbiter_4port-rr_arbiter_4port   -               
+[13]    Passed   BLK_NO_RCHB   dead_code_prop_21   PRE      0             1       ../rtl/arbiter_improved.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[14]    Passed   BLK_NO_RCHB   dead_code_prop_22   N        0.000983953   1       ../rtl/arbiter_improved.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[15]    Passed   BLK_NO_RCHB   dead_code_prop_23   N        0.000422955   1       ../rtl/arbiter_improved.sv :58    rr_arbiter_4port-rr_arbiter_4port   -               
+[16]    Passed   BLK_NO_RCHB   dead_code_prop_24   N        0.000313044   1       ../rtl/arbiter_improved.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+[17]    Passed   BLK_NO_RCHB   dead_code_prop_25   PRE      0             1       ../rtl/arbiter_improved.sv :69    rr_arbiter_4port-rr_arbiter_4port   -               
+
+
+============================================================================================
+      Section 3.4: PROPERTIES DETAILS  -  AUTO_FORMAL_SIGNALS
+============================================================================================
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Status | Tag         | Property Name           | Engine | Time     | Bound | Source Location                 | Instance-Module                   | Grouping status 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Passed   SIG_IS_STCK   signals_stuckat_prop_26   Ht       0.001127   2       ../rtl/arbiter_improved.sv :45    rr_arbiter_4port-rr_arbiter_4port   -               
+
+
+********************************************************************************************
+
+
+
+

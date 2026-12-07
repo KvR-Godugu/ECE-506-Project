@@ -1,0 +1,198 @@
+***********************************************************
+  Title: Jasper(TM) - Superlint Violation/Property Report  
+***********************************************************
+
+  Date: Dec 03 18:22:09 PST 2026  
+  Tool Version: 2024.06p002 64 bits  
+  Top Module: rr_arbiter_4port  
+
+
+********************************************************************************************
+      Section 1: LINT DOMAIN
+********************************************************************************************
+
+============================================================================================
+      Section 1.1: VIOLATIONS SUMMARY
+============================================================================================
+--------------------------------------------------------
+ Category    | Error | Warning | Info | Waived | Total 
+--------------------------------------------------------
+  CODINGSTYLE   0       3         0      0        3     
+  FILEFORMAT    0       1         0      0        1     
+  STRUCTURAL    0       3         0      0        3     
+  Total         0       7         0      0        7     
+
+
+============================================================================================
+      Section 1.2: VIOLATIONS DETAILS  -  CODINGSTYLE
+============================================================================================
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Severity | Tag         | Message                                                                              | Source Location                 | Instance-Module    | Grouping Status 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Warning    CAS_NR_DEFX   "Signal 'mask_next' assigned in case statement is not assigned to X in default case"   ../rtl/arbiter_baseline.sv :53    *-rr_arbiter_4port   -               
+[2]     Warning    OTP_NR_READ   "Output port 'gnt' is read inside the design-unit 'rr_arbiter_4port'"                  ../rtl/arbiter_baseline.sv :23    *-rr_arbiter_4port   Grouped         
+[3]     Warning    OTP_NR_READ   "Output port 'gnt' is read inside the design-unit 'rr_arbiter_4port'"                  ../rtl/arbiter_baseline.sv :53    *-rr_arbiter_4port   -               
+
+
+============================================================================================
+      Section 1.3: VIOLATIONS DETAILS  -  FILEFORMAT
+============================================================================================
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Severity | Tag         | Message                                                                       | Source Location                | Instance-Module    | Grouping Status 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Warning    FIL_MS_DUNM   "Module name 'rr_arbiter_4port' differs from file name 'arbiter_baseline.sv'"   ../rtl/arbiter_baseline.sv :8    *-rr_arbiter_4port   -               
+
+
+============================================================================================
+      Section 1.4: VIOLATIONS DETAILS  -  STRUCTURAL
+============================================================================================
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Severity | Tag         | Message                                                                                  | Source Location                 | Instance-Module                   | Grouping Status 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Warning    CMB_NR_TLIO   "Combinational path detected between top-level input 'rst_n' and top-level output 'gnt'"   ../rtl/arbiter_baseline.sv :12    rr_arbiter_4port-rr_arbiter_4port   Grouped         
+[2]     Warning    FLP_NO_ASRT   "Flip-flop 'mask_q' does not have any asynchronous set or reset"                           ../rtl/arbiter_baseline.sv :65    *-rr_arbiter_4port                  -               
+[3]     Warning    MOD_NO_IPRG   "Input port 'req' of top-level design-unit is not registered"                              ../rtl/arbiter_baseline.sv :11    rr_arbiter_4port-rr_arbiter_4port   -               
+
+
+********************************************************************************************
+
+
+********************************************************************************************
+      Section 2: AUTO_FORMAL Domain: 
+********************************************************************************************
+
+============================================================================================
+      Section 2.1: PROPERTIES SUMMARY
+============================================================================================
+-------------------------------------------------------------------------------------------------------------------------
+ Category                          | CEX | Unreachable | Unprocessed | Undetermined | Proven | Covered | Waived | Total 
+-------------------------------------------------------------------------------------------------------------------------
+  AUTO_FORMAL_CASE                    0     0             1             0              0        0         0        1     
+  AUTO_FORMAL_COMBO_LOOP              0     0             1             0              0        0         0        1     
+  AUTO_FORMAL_DEAD_CODE               0     0             12            0              0        0         0        12    
+  AUTO_FORMAL_FSM_DEADLOCK_LIVELOCK   0     0             10            0              0        0         0        10    
+  AUTO_FORMAL_FSM_REACHABILITY        0     0             41            0              0        0         0        41    
+  AUTO_FORMAL_SIGNALS                 0     0             2             0              0        0         0        2     
+  Total                               0     0             67            0              0        0         0        67    
+
+
+============================================================================================
+      Section 2.2: PROPERTIES DETAILS  -  AUTO_FORMAL_CASE
+============================================================================================
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Status      | Tag         | Property Name        | Engine | Time | Bound | Source Location                 | Instance-Module                   | Grouping status 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Unprocessed   CAS_IS_DFRC   default_case_prop_10   ?        0      1 -     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+
+
+============================================================================================
+      Section 2.3: PROPERTIES DETAILS  -  AUTO_FORMAL_COMBO_LOOP
+============================================================================================
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Status      | Tag         | Property Name                     | Engine | Time | Bound | Source Location                 | Instance-Module                   | Grouping status 
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Unprocessed   MOD_IS_FCMB   combinational_loop_gnt[3]_prop_76   ?        0      1 -     ../rtl/arbiter_baseline.sv :33    rr_arbiter_4port-rr_arbiter_4port   -               
+
+
+============================================================================================
+      Section 2.4: PROPERTIES DETAILS  -  AUTO_FORMAL_DEAD_CODE
+============================================================================================
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Status      | Tag         | Property Name     | Engine | Time | Bound | Source Location                 | Instance-Module                   | Grouping status 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Unprocessed   BLK_NO_RCHB   dead_code_prop_11   ?        0      1 -     ../rtl/arbiter_baseline.sv :23    rr_arbiter_4port-rr_arbiter_4port   -               
+[2]     Unprocessed   BLK_NO_RCHB   dead_code_prop_12   ?        0      1 -     ../rtl/arbiter_baseline.sv :36    rr_arbiter_4port-rr_arbiter_4port   -               
+[3]     Unprocessed   BLK_NO_RCHB   dead_code_prop_13   ?        0      1 -     ../rtl/arbiter_baseline.sv :38    rr_arbiter_4port-rr_arbiter_4port   -               
+[4]     Unprocessed   BLK_NO_RCHB   dead_code_prop_14   ?        0      1 -     ../rtl/arbiter_baseline.sv :40    rr_arbiter_4port-rr_arbiter_4port   -               
+[5]     Unprocessed   BLK_NO_RCHB   dead_code_prop_15   ?        0      1 -     ../rtl/arbiter_baseline.sv :42    rr_arbiter_4port-rr_arbiter_4port   -               
+[6]     Unprocessed   BLK_NO_RCHB   dead_code_prop_16   ?        0      1 -     ../rtl/arbiter_baseline.sv :44    rr_arbiter_4port-rr_arbiter_4port   -               
+[7]     Unprocessed   BLK_NO_RCHB   dead_code_prop_17   ?        0      1 -     ../rtl/arbiter_baseline.sv :51    rr_arbiter_4port-rr_arbiter_4port   -               
+[8]     Unprocessed   BLK_NO_RCHB   dead_code_prop_18   ?        0      1 -     ../rtl/arbiter_baseline.sv :55    rr_arbiter_4port-rr_arbiter_4port   -               
+[9]     Unprocessed   BLK_NO_RCHB   dead_code_prop_19   ?        0      1 -     ../rtl/arbiter_baseline.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[10]    Unprocessed   BLK_NO_RCHB   dead_code_prop_20   ?        0      1 -     ../rtl/arbiter_baseline.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[11]    Unprocessed   BLK_NO_RCHB   dead_code_prop_21   ?        0      1 -     ../rtl/arbiter_baseline.sv :58    rr_arbiter_4port-rr_arbiter_4port   -               
+[12]    Unprocessed   BLK_NO_RCHB   dead_code_prop_22   ?        0      1 -     ../rtl/arbiter_baseline.sv :69    rr_arbiter_4port-rr_arbiter_4port   -               
+
+
+============================================================================================
+      Section 2.5: PROPERTIES DETAILS  -  AUTO_FORMAL_FSM_DEADLOCK_LIVELOCK
+============================================================================================
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Status      | Tag         | Property Name                 | Engine | Time | Bound | Source Location                 | Instance-Module                   | Grouping status 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Unprocessed   FSM_IS_DDLK   fsm_state_deadlock_0_prop_42    ?        0      1 -     ../rtl/arbiter_baseline.sv :50    rr_arbiter_4port-rr_arbiter_4port   -               
+[2]     Unprocessed   FSM_IS_DDLK   fsm_state_deadlock_8_prop_43    ?        0      1 -     ../rtl/arbiter_baseline.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[3]     Unprocessed   FSM_IS_DDLK   fsm_state_deadlock_12_prop_44   ?        0      1 -     ../rtl/arbiter_baseline.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[4]     Unprocessed   FSM_IS_DDLK   fsm_state_deadlock_15_prop_45   ?        0      1 -     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+[5]     Unprocessed   FSM_IS_LVLK   fsm_livelock_15_prop_40         ?        0      1 -     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+[6]     Unprocessed   FSM_IS_PDLK   fsm_state_deadlock_0_prop_46    ?        0      (0)     ../rtl/arbiter_baseline.sv :50    rr_arbiter_4port-rr_arbiter_4port   -               
+[7]     Unprocessed   FSM_IS_PDLK   fsm_state_deadlock_8_prop_47    ?        0      (0)     ../rtl/arbiter_baseline.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[8]     Unprocessed   FSM_IS_PDLK   fsm_state_deadlock_12_prop_48   ?        0      (0)     ../rtl/arbiter_baseline.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[9]     Unprocessed   FSM_IS_PDLK   fsm_state_deadlock_15_prop_49   ?        0      (0)     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+[10]    Unprocessed   FSM_IS_PLLK   fsm_livelock_15_prop_41         ?        0      (0)     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+
+
+============================================================================================
+      Section 2.6: PROPERTIES DETAILS  -  AUTO_FORMAL_FSM_REACHABILITY
+============================================================================================
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Status      | Tag         | Property Name                          | Engine | Time | Bound | Source Location                 | Instance-Module                   | Grouping status 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_0_15_0_prop_50     ?        0      1 -     ../rtl/arbiter_baseline.sv :51    rr_arbiter_4port-rr_arbiter_4port   -               
+[2]     Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_0_15_8_prop_51     ?        0      1 -     ../rtl/arbiter_baseline.sv :51    rr_arbiter_4port-rr_arbiter_4port   -               
+[3]     Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_0_15_12_prop_52    ?        0      1 -     ../rtl/arbiter_baseline.sv :51    rr_arbiter_4port-rr_arbiter_4port   -               
+[4]     Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_8_0_15_prop_53     ?        0      1 -     ../rtl/arbiter_baseline.sv :58    rr_arbiter_4port-rr_arbiter_4port   -               
+[5]     Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_8_12_0_prop_54     ?        0      1 -     ../rtl/arbiter_baseline.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[6]     Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_8_12_8_prop_55     ?        0      1 -     ../rtl/arbiter_baseline.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[7]     Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_8_12_15_prop_56    ?        0      1 -     ../rtl/arbiter_baseline.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[8]     Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_8_15_0_prop_57     ?        0      1 -     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+[9]     Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_8_15_8_prop_58     ?        0      1 -     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+[10]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_8_15_12_prop_59    ?        0      1 -     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+[11]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_12_0_15_prop_60    ?        0      1 -     ../rtl/arbiter_baseline.sv :58    rr_arbiter_4port-rr_arbiter_4port   -               
+[12]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_12_8_0_prop_61     ?        0      1 -     ../rtl/arbiter_baseline.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[13]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_12_8_12_prop_62    ?        0      1 -     ../rtl/arbiter_baseline.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[14]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_12_8_15_prop_63    ?        0      1 -     ../rtl/arbiter_baseline.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[15]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_12_15_0_prop_64    ?        0      1 -     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+[16]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_12_15_8_prop_65    ?        0      1 -     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+[17]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_12_15_12_prop_66   ?        0      1 -     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+[18]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_15_0_15_prop_67    ?        0      1 -     ../rtl/arbiter_baseline.sv :58    rr_arbiter_4port-rr_arbiter_4port   -               
+[19]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_15_8_0_prop_68     ?        0      1 -     ../rtl/arbiter_baseline.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[20]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_15_8_12_prop_69    ?        0      1 -     ../rtl/arbiter_baseline.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[21]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_15_8_15_prop_70    ?        0      1 -     ../rtl/arbiter_baseline.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[22]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_15_12_0_prop_71    ?        0      1 -     ../rtl/arbiter_baseline.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[23]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_15_12_8_prop_72    ?        0      1 -     ../rtl/arbiter_baseline.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[24]    Unprocessed   FSM_NO_MTRN   fsm_multi_trans_cover_15_12_15_prop_73   ?        0      1 -     ../rtl/arbiter_baseline.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[25]    Unprocessed   FSM_NO_RCHB   fsm_state_cover_0_prop_23                ?        0      1 -     ../rtl/arbiter_baseline.sv :58    rr_arbiter_4port-rr_arbiter_4port   -               
+[26]    Unprocessed   FSM_NO_RCHB   fsm_state_cover_8_prop_24                ?        0      1 -     ../rtl/arbiter_baseline.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[27]    Unprocessed   FSM_NO_RCHB   fsm_state_cover_12_prop_25               ?        0      1 -     ../rtl/arbiter_baseline.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[28]    Unprocessed   FSM_NO_RCHB   fsm_state_cover_15_prop_26               ?        0      1 -     ../rtl/arbiter_baseline.sv :51    rr_arbiter_4port-rr_arbiter_4port   -               
+[29]    Unprocessed   FSM_NO_TRRN   fsm_trans_cover_0_15_prop_27             ?        0      1 -     ../rtl/arbiter_baseline.sv :51    rr_arbiter_4port-rr_arbiter_4port   -               
+[30]    Unprocessed   FSM_NO_TRRN   fsm_trans_cover_8_0_prop_28              ?        0      1 -     ../rtl/arbiter_baseline.sv :58    rr_arbiter_4port-rr_arbiter_4port   -               
+[31]    Unprocessed   FSM_NO_TRRN   fsm_trans_cover_8_8_prop_29              ?        0      1 -     ../rtl/arbiter_baseline.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[32]    Unprocessed   FSM_NO_TRRN   fsm_trans_cover_8_12_prop_30             ?        0      1 -     ../rtl/arbiter_baseline.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[33]    Unprocessed   FSM_NO_TRRN   fsm_trans_cover_8_15_prop_31             ?        0      1 -     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+[34]    Unprocessed   FSM_NO_TRRN   fsm_trans_cover_12_0_prop_32             ?        0      1 -     ../rtl/arbiter_baseline.sv :58    rr_arbiter_4port-rr_arbiter_4port   -               
+[35]    Unprocessed   FSM_NO_TRRN   fsm_trans_cover_12_8_prop_33             ?        0      1 -     ../rtl/arbiter_baseline.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[36]    Unprocessed   FSM_NO_TRRN   fsm_trans_cover_12_12_prop_34            ?        0      1 -     ../rtl/arbiter_baseline.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[37]    Unprocessed   FSM_NO_TRRN   fsm_trans_cover_12_15_prop_35            ?        0      1 -     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+[38]    Unprocessed   FSM_NO_TRRN   fsm_trans_cover_15_0_prop_36             ?        0      1 -     ../rtl/arbiter_baseline.sv :58    rr_arbiter_4port-rr_arbiter_4port   -               
+[39]    Unprocessed   FSM_NO_TRRN   fsm_trans_cover_15_8_prop_37             ?        0      1 -     ../rtl/arbiter_baseline.sv :57    rr_arbiter_4port-rr_arbiter_4port   -               
+[40]    Unprocessed   FSM_NO_TRRN   fsm_trans_cover_15_12_prop_38            ?        0      1 -     ../rtl/arbiter_baseline.sv :56    rr_arbiter_4port-rr_arbiter_4port   -               
+[41]    Unprocessed   FSM_NO_TRRN   fsm_trans_cover_15_15_prop_39            ?        0      1 -     ../rtl/arbiter_baseline.sv :59    rr_arbiter_4port-rr_arbiter_4port   -               
+
+
+============================================================================================
+      Section 2.7: PROPERTIES DETAILS  -  AUTO_FORMAL_SIGNALS
+============================================================================================
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Status      | Tag         | Property Name           | Engine | Time | Bound | Source Location                 | Instance-Module                   | Grouping status 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Unprocessed   SIG_IS_STCK   signals_stuckat_prop_74   ?        0      1 -     ../rtl/arbiter_baseline.sv :33    rr_arbiter_4port-rr_arbiter_4port   -               
+[2]     Unprocessed   SIG_IS_STCK   signals_stuckat_prop_75   ?        0      1 -     ../rtl/arbiter_baseline.sv :65    rr_arbiter_4port-rr_arbiter_4port   -               
+
+
+********************************************************************************************
+
+
+
+
